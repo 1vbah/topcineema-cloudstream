@@ -1,0 +1,8 @@
+{
+    "name": "TopCineema",
+    "description": "CloudStream extension for topcineema.cc - Arabic movies, TV series and anime",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/1vbah/topcineema-cloudstream/builds/plugins.json"
+    ]
+}
