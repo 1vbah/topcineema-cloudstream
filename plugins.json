@@ -1,0 +1,24 @@
+[
+    {
+        "iconUrl": "https://topcineema.cc/wp-content/uploads/2023/05/cropped-icon-192x192.png",
+        "fileHash": "sha256-edadcc262c25e37fa576450da433564fc345396b0d0c21beed1f88fdf3998572",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/1vbah/topcineema-cloudstream",
+        "fileSize": 39447,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "TopCineema"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "TopCineema",
+        "description": "TopCineema - Arabic movies, TV series and anime streaming site",
+        "url": "https://raw.githubusercontent.com/1vbah/topcineema-cloudstream/builds/TopCineema.cs3",
+        "name": "TopCineema"
+    }
+]
