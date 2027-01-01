@@ -92,6 +92,9 @@ The repository is ready to be pushed to GitHub and built with GitHub Actions, fo
 > - The Kotlin Gradle plugin is pinned to `2.4.0` instead of the template's `2.1.0`: the current
 >   CloudStream pre-release API jar (`classes.jar`) is compiled with Kotlin 2.4, and building
 >   against it with Kotlin 2.1 fails with *"incompatible classes were found in dependencies"*.
+> - `android-actions/setup-android@v4` and `actions/setup-java@v4` (Temurin 17) replace the
+>   template's `@v2`/`@v1` steps, because `setup-android@v2` fails on current GitHub runners
+>   with *"Failed to find package 'tools'"*.
 
 ## Building locally
 

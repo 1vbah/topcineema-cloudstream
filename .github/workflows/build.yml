@@ -33,12 +33,14 @@ jobs:
         run: rm -f $GITHUB_WORKSPACE/builds/*.cs3
 
       - name: Setup JDK 17
-        uses: actions/setup-java@v1
+        uses: actions/setup-java@v4
         with:
+          distribution: temurin
           java-version: 17
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v2
+        # v2 fails on current runners ("Failed to find package 'tools'"), v4 handles the new SDK layout.
+        uses: android-actions/setup-android@v4
 
       - name: Build Plugins
         run: |
