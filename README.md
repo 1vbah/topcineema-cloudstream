@@ -147,3 +147,8 @@ the generated `.cs3` path. `./gradlew makePluginsJson` generates `build/plugins.
 - The site sometimes links to deleted posts (HTTP 404); `load()` returns `null` for those.
 - This project is for educational / personal use only. All content is streamed from third-party
   services; the author is not affiliated with topcineema.cc.
+
+## Maintainer / agent notes
+
+See [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md) for the current project status, local build
+environment, and the notes/next steps for adding the FaselHD provider.
